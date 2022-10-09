@@ -1,19 +1,8 @@
 ## Details
 
-|**Start date**|07/10/2022|
+|Start date|End date|
 |---|---|
-|**End date**|_21/10/2022_|
-
-<table>
-  <tr>
-    <th>Fruit</th>
-    <td>Banana</td>
-  </tr>
-  <tr>
-    <th>Vegetable</th>
-    <td>Carrot</td>
-  </tr>
-</table>
+|07/10/2022|21/10/2022|
 
 ## Sprint team memebers
 
