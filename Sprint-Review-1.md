@@ -3,6 +3,13 @@
 |---|
 | 21/10/2022 |
 
+## Sprint team memebers
+
+| Assistant  | Role  |  
+|---|---|
+| Jordi Lazo |  Developer |
+| Didac Colominas |  Scrum Master |
+
 ## Completed tasks
 | Task  | Member  |  Completed | Time |
 |---|---|---|---|
