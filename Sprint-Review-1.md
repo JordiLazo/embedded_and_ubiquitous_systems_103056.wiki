@@ -1,3 +1,9 @@
+## Details
+| Date|
+|---|
+| 21/10/2022 |
+
+
 | Task  | Member  |  Completed | Time |
 |---|---|---|---|
 | Read official documentation and manuals of the components  | Jordi Lazo | Yes | 4h |
