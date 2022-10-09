@@ -19,6 +19,10 @@
 | Search for the necessary libraries to be able to test the components |  Didac Colominas | Yes | 4h |
 | Write the code to be able to read with the heart rate sensor | Jordi Lazo | Yes | 4h |
 
+## Review
+1. We are working great as a team.
+2. We are meeting the goals.
+
 ## Product backlog
 
 | Task  | Member  |  
