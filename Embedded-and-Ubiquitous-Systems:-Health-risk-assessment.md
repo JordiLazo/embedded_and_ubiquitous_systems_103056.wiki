@@ -4,7 +4,7 @@
 
 ##  Sprint Review
 
-[Sprint Review 1: 07/10/2022 - 21/10/2022](sprint_review_1)
+[Sprint Review 1](sprint%20review%201)
 
 
 ##  Sprint Prospective
