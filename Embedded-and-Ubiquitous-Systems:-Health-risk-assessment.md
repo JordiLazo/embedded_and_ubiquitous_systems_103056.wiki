@@ -1,6 +1,6 @@
 ##  Sprint Planning
 
-[Sprint Planning 1: 07/10/2022 - 21/10/2022](sprint planning 1)
+[Sprint Planning 1: 07/10/2022 - 21/10/2022](sprint%20planning%201)
 
 ##  Sprint Review
 
