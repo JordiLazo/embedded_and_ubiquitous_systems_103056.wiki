@@ -18,3 +18,12 @@
 | Configure and connect components |  Didac Colominas | Yes | 4h |
 | Search for the necessary libraries to be able to test the components |  Didac Colominas | Yes | 4h |
 | Write the code to be able to read with the heart rate sensor | Jordi Lazo | Yes | 4h |
+
+## Product backlog
+
+| Task  | Member  |  
+|---|---|
+| New things to be done  | Jordi Lazo |
+| New things to be done | Jordi Lazo |
+| New things to be done |  Didac Colominas |
+| New things to be done |  Didac Colominas | 
