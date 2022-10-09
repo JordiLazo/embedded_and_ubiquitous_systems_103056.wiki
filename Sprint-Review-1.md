@@ -1,5 +1,5 @@
 | Task  | Member  |  Completed | Time |
-|---|---|
+|---|---|---|---|
 | Read official documentation and manuals of the components  | Jordi Lazo | Yes | 4h |
 | Install and set up arduino IDE | Jordi Lazo | Yes | 4h |
 | Configure and connect components |  Didac Colominas | Yes | 4h |
