@@ -1,8 +1,8 @@
 ## Details
 
 | **Start date** | 07/10/2022 |
-|:----------:|:--:|
-|   **End date**  | 21/10/2022 |
+|:---:|:--:|
+|**End date**  | 21/10/2022 |
 
 ## Sprint team memebers
 
