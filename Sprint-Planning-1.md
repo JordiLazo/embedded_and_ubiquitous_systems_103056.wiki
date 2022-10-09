@@ -1,3 +1,9 @@
+## Details
+| Start date| End date  |  
+|---|---|
+| 07/10/2022 |  21/10/2022 |
+
+
 ## Sprint team memebers
 
 | Assistant  | Role  |  
