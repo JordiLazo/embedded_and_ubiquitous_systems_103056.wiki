@@ -11,7 +11,7 @@
 
 [Sprint Retrospective 1](sprint%20retrospective%201)
 
-## Weekly Meeting
+## Meetings
 
 [Meeting 1](Meeting%201)
 
