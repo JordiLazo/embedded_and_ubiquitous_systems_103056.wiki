@@ -1,7 +1,7 @@
 ## Details
-| Start date| End date  |  
+| Start date| 07/10/2022  |  
 |---|---|
-| 07/10/2022 |  21/10/2022 |
+| End date|  21/10/2022 |
 
 
 ## Sprint team memebers
@@ -16,3 +16,5 @@
 2. Search and read all the documentation about the components and their libraries.
 3. Connect and program the heart rate sensor (MAX30102).
 4. Connect and program the controller ESP-01.
+
+## 
