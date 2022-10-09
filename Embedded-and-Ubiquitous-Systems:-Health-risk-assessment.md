@@ -9,11 +9,11 @@
 
 ##  Sprint Prospective
 
-[Sprint Retrospective 1: 07/10/2022 - 21/10/2022](sprint_retrospective_1)
+[Sprint Retrospective 1](sprint%20retrospective%201)
 
 ## Weekly Meeting
 
-[Weekly Meeting: 02/04/2021](weekly_meeting_02_04_2021)
+[Meeting 1](Meeting%201)
 
 ## Documentation
 
