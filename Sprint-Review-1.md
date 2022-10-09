@@ -1,1 +1,7 @@
-## J
+| Task  | Member  |  Completed | Time |
+|---|---|
+| Read official documentation and manuals of the components  | Jordi Lazo | Yes | 4h |
+| Install and set up arduino IDE | Jordi Lazo | Yes | 4h |
+| Configure and connect components |  Didac Colominas | Yes | 4h |
+| Search for the necessary libraries to be able to test the components |  Didac Colominas | Yes | 4h |
+| Write the code to be able to read with the heart rate sensor | Jordi Lazo | Yes | 4h |
