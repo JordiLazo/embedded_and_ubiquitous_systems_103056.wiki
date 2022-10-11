@@ -1,4 +1,4 @@
-# Embedded and Ubiquitous Systems: Health risk assessment(https://github.com/JordiLazo/103056_Embedded_and_Ubiquitous_Systems)
+# [Embedded and Ubiquitous Systems: Health risk assessment](https://github.com/JordiLazo/103056_Embedded_and_Ubiquitous_Systems)
 
 ##  Sprint Planning
 
@@ -15,7 +15,7 @@
 
 ## Daily Scrum
 
-[Daily Scrum](daily%20scrum%201)
+[Daily Scrum 1](daily%20scrum%201)
 
 ## Media
 
