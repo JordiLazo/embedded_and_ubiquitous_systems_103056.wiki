@@ -3,9 +3,9 @@
 |---|
 | 21/10/2022 |
 
-## Sprint team memebers
+## Sprint team member
 
-| Assistant  | Role  |  
+| Team member | Role  |  
 |---|---|
 | Jordi Lazo |  Developer |
 | Didac Colominas |  Scrum Master |
