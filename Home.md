@@ -1,4 +1,4 @@
-# Embedded and Ubiquitous Systems: Health risk assessment
+# Embedded and Ubiquitous Systems: Health risk assessment(https://github.com/JordiLazo/103056_Embedded_and_Ubiquitous_Systems)
 
 ##  Sprint Planning
 
@@ -13,9 +13,9 @@
 
 [Sprint Retrospective 1](sprint%20retrospective%201)
 
-## Meetings
+## Daily Scrum
 
-[Meeting 1](Meeting%201)
+[Daily Scrum](daily%20scrum%201)
 
 ## Media
 
