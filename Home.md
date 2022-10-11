@@ -17,7 +17,7 @@
 
 [Meeting 1](Meeting%201)
 
-## Documentation
+## Media
 
 [UML diagram](uml_diagram)
 
