@@ -13,10 +13,10 @@ Sprint Planning is an event that defines what can be delivered in the upcoming s
 | Didac Colominas | Developer |
 
 ## Agenda
-1. Analyze the components that we will need for the task.
-2. Search and read all the documentation about the components and their libraries.
-3. Connect and program the heart rate sensor (MAX30102).
-4. Connect and program the controller ESP-01.
+* Analyze the components that we will need for the task.
+* Search and read all the documentation about the components and their libraries.
+* Connect and program the heart rate sensor (MAX30102).
+* Connect and program the controller ESP-01.
 
 ## Product backlog
 
