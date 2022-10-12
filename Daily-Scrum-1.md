@@ -1,3 +1,4 @@
+The purpose of the Daily Scrum is to inspect progress toward the Sprint Goal and adapt the Sprint Backlog as necessary, adjusting the upcoming planned work.
 ## Date
 | Date | Hour |
 |---|---|
@@ -5,12 +6,19 @@
 
 ## Sprint team members
 
-| Assistant  | Role  |  
+| Team member  | Role  |  
 |---|---|
-| Jordi Lazo |  Developer |
-| Didac Colominas |  Scrum Master |
+| Jordi Lazo | Scrum master |
+| Didac Colominas | Developer |
 
-## Review
+## Meeting
+| Team member  | Progress  | Problem |
+|---|---|---|
+| Jordi Lazo | We are working on programming the arduino and continue studying the components | None |
+| Didac Colominas | We are working on programming the arduino and continue studying the components | None |
+
+
+## Notes
 1. We connect and configure the temperature sensor to the Arduino UNO microcontroller.
 2. We connect and configure the LCD screen to the arduino UNO.
 3. We install the arduino IDE on Jordi's PC.
