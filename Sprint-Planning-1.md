@@ -20,7 +20,7 @@ Sprint Planning is an event that defines what can be delivered in the upcoming s
 
 ## Product backlog
 
-| Task  | Member | Time estimated |
+| Task  | Team member | Time estimated |
 |---|---|---|
 | Read official documentation and manuals of the components  | Jordi Lazo | 12h |
 | Install and set up arduino IDE | Jordi Lazo | 12h |
