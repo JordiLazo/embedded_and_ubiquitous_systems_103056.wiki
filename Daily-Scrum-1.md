@@ -19,9 +19,9 @@ The purpose of the Daily Scrum is to inspect progress toward the Sprint Goal and
 
 
 ## Notes
-1. We connect and configure the temperature sensor to the Arduino UNO microcontroller.
-2. We connect and configure the LCD screen to the arduino UNO.
-3. We install the arduino IDE on Jordi's PC.
-4. We connect and configure the heart rate sensor next to the LCD screen.
-5. We install the necessary libraries to be able to use the temperature sensor, the LCD screen and the heart rate sensor.
-6. We create the repository on github where we store the controller codes.
+* We connect and configure the temperature sensor to the Arduino UNO microcontroller.
+* We connect and configure the LCD screen to the arduino UNO.
+* We install the arduino IDE on Jordi's PC.
+* We connect and configure the heart rate sensor next to the LCD screen.
+* We install the necessary libraries to be able to use the temperature sensor, the LCD screen and the heart rate sensor.
+* We create the repository on github where we store the controller codes.
