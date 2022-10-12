@@ -1,14 +1,15 @@
-## Details
+The purpose of the Sprint Retrospective is to plan ways to increase the process and effectiveness.
+## Retrospective date
 | Date |
 |---|
 | 21/10/2022 |
 
 ## Sprint team members
 
-| Assistant  | Role  |  
+| Team member | Role  |  
 |---|---|
-| Jordi Lazo |  Developer |
-| Didac Colominas |  Scrum Master |
+| Jordi Lazo |  Scrum master |
+| Didac Colominas | Developer |
 
 ## Retrospective Overview 
 
