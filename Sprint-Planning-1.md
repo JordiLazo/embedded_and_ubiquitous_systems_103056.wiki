@@ -7,7 +7,7 @@ Sprint Planning is an event that defines what can be delivered in the upcoming s
 
 ## Sprint team members
 
-| Assistant  | Role  |  
+| Team member  | Role  |  
 |---|---|
 | Jordi Lazo |  Scrum master |
 | Didac Colominas | Developer |
