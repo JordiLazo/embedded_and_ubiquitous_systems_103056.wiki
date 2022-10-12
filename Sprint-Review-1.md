@@ -1,33 +1,31 @@
-## Details
+The purpose of the Sprint Review is to inspect the outcome of the Sprint and determine future
+adaptations. 
+## Review date
 | Date |
 |---|
 | 21/10/2022 |
 
-## Sprint team member
-
-| Team member | Role  |  
+## Sprint team members
+| Team member | Role |  
 |---|---|
-| Jordi Lazo |  Developer |
-| Didac Colominas |  Scrum Master |
+| Jordi Lazo | Scrum master |
+| Didac Colominas | Developer |
 
 ## Completed tasks
-| Task  | Member  |  Completed | Time |
+| Task  | Team member |  Completed | Time estimated | Time logged |
 |---|---|---|---|
-| Read official documentation and manuals of the components  | Jordi Lazo | Yes | 4h |
-| Install and set up arduino IDE | Jordi Lazo | Yes | 4h |
-| Configure and connect components |  Didac Colominas | Yes | 4h |
-| Search for the necessary libraries to be able to test the components |  Didac Colominas | Yes | 4h |
-| Write the code to be able to read with the heart rate sensor | Jordi Lazo | Yes | 4h |
+| Read official documentation and manuals of the components  | Jordi Lazo | Yes | 12h | 12h |
+| Install and set up arduino IDE | Jordi Lazo | Yes | 12h | 12h |
+| Configure and connect components |  Didac Colominas | Yes | 12h | 12h |
+| Search for the necessary libraries to be able to test the components |  Didac Colominas | Yes | 12h | 12h |
+| Write the code to be able to read with the heart rate sensor | Jordi Lazo | Yes | 12h | 12h |
 
-## Review
-1. We are working great as a team.
-2. We are meeting the goals.
+## Feedback
+* We are working great as a team.
+* We are meeting the goals.
 
-## Product backlog
-
-| Task  | Member  |  
+## Product Backlog
+After finishing the sprint review the following product backlog will be added or modified:
+| Task  | Team member |  
 |---|---|
-| New things to be done  | Jordi Lazo |
-| New things to be done | Jordi Lazo |
-| New things to be done |  Didac Colominas |
-| New things to be done |  Didac Colominas | 
+| 1.0: The superadmin must log in in the system  | Jordi Lazo |
