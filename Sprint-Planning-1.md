@@ -26,4 +26,4 @@ Sprint Planning is an event that defines what can be delivered in the upcoming s
 | Install and set up arduino IDE | Jordi Lazo | 12h |
 | Configure and connect components |  Didac Colominas & Jordi Lazo | 12h |
 | Search for the necessary libraries to be able to test the components |  Didac Colominas & Jordi Lazo | 12h |
-| Write the code to be able to read with the heart rate sensor | Jordi Lazo & Jordi Lazo | 12h |
+| Write the code to be able to read with the heart rate sensor | Didac Colominas & Jordi Lazo | 12h |
