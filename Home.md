@@ -16,9 +16,3 @@
 ## Daily Scrum
 
 [Daily Scrum 1](daily%20scrum%201)
-
-## Media
-
-[UML diagram](uml_diagram)
-
-[Context diagram](context_diagram)
