@@ -17,13 +17,16 @@ Sprint Planning is an event that defines what can be delivered in the upcoming s
 * Search and read all the documentation about the components and their libraries.
 * Connect and program the heart rate sensor (MAX30102).
 * Connect and program the controller ESP-01.
+* Connect and program the servo.
 
 ## Product backlog
 
 | Task  | Team member | Time estimated |
 |---|---|---|
-| Read official documentation and manuals of the components  | Jordi Lazo & Didac Colominas | 12h |
-| Install and set up arduino IDE | Jordi Lazo | 12h |
-| Configure and connect components |  Didac Colominas & Jordi Lazo | 12h |
-| Search for the necessary libraries to be able to test the components |  Didac Colominas & Jordi Lazo | 12h |
-| Write the code to be able to read with the heart rate sensor | Didac Colominas & Jordi Lazo | 12h |
+| Read official documentation and manuals of the components  | Jordi Lazo & Didac Colominas | 4h |
+| Install and set up arduino IDE search and install all necessary libraries| Jordi Lazo | 1h |
+| Configure and connect components (LCD, I2C, Arduino UNO, ESP-01,Servo, Heart rate sensor, Temperature Sensor) |  Didac Colominas & Jordi Lazo | 1h |
+| Search for the necessary libraries to be able to test the components |  Didac Colominas & Jordi Lazo | 2h |
+| Write the code to be able to read the data transferred by the heart rate sensor | Jordi Lazo | 2h |
+| Write the code to be able to read the data transferred by the temperature sensor | Jordi Lazo | 2h |
+| Write the code to be able to move the servo | Didac Colomines | 1h |
