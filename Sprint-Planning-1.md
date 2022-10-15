@@ -26,7 +26,6 @@ Sprint Planning is an event that defines what can be delivered in the upcoming s
 | Read official documentation and manuals of the components  | Jordi Lazo & Didac Colominas | 2h |
 | Install and set up arduino IDE search and install all necessary libraries| Jordi Lazo | 1h |
 | Configure and connect components (LCD, I2C, Arduino UNO, ESP-01,Servo, Heart rate sensor, Temperature Sensor) |  Didac Colominas & Jordi Lazo | 1h |
-| Search for the necessary libraries to be able to test the components |  Didac Colominas & Jordi Lazo | 2h |
 | Write the code to be able to read the data transferred by the heart rate sensor | Jordi Lazo | 2h |
 | Write the code to be able to read the data transferred by the temperature sensor | Jordi Lazo | 2h |
 | Write the code to be able to move the servo | Didac Colomines | 1h |
