@@ -29,3 +29,4 @@ Sprint Planning is an event that defines what can be delivered in the upcoming s
 | Write the code to be able to read the data transferred by the heart rate sensor | Jordi Lazo | 2h |
 | Write the code to be able to read the data transferred by the temperature sensor | Jordi Lazo | 2h |
 | Write the code to be able to move the servo | Didac Colomines | 1h |
+| Write the code to be able to show the data transferred by the heart rate sensor in the LCD screen | Didac Colomines  | 1h |
