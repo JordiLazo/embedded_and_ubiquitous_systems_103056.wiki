@@ -14,8 +14,8 @@ The purpose of the Daily Scrum is to inspect progress toward the Sprint Goal and
 ## Meeting
 | Team member  | Progress  | Problem |
 |---|---|---|
-| Jordi Lazo | Sprint 1 progress completed | None |
-| Didac Colominas | Sprint 1 progress completed | None |
+| Jordi Lazo | Sprint 1 progress completed | Keep to studying MQTT protocol |
+| Didac Colominas | Sprint 1 progress completed | Keep to studying MQTT protocol |
 
 
 ## Notes
