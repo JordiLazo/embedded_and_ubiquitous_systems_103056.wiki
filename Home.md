@@ -17,4 +17,4 @@
 
 [Daily Scrum 1](daily%20scrum%201)
 
-[Daily Scrum 2](daily%20crum%202)
+[Daily Scrum 2](daily%20scrum%202)
