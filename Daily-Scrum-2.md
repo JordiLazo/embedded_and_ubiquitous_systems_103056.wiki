@@ -2,7 +2,7 @@ The purpose of the Daily Scrum is to inspect progress toward the Sprint Goal and
 ## Date
 | Date | Hour | Total time |
 |---|---|---|
-| 14/10/2022 | 16:00h - 18:10h | 2h and 10min |
+| 14/10/2022 | 16:00h - 18:10h | 130 min |
 
 ## Sprint team members
 
@@ -14,16 +14,14 @@ The purpose of the Daily Scrum is to inspect progress toward the Sprint Goal and
 ## Meeting
 | Team member  | Progress  | Problem |
 |---|---|---|
-| Jordi Lazo | We are working on programming the arduino and continue studying the components | None |
-| Didac Colominas | We are working on programming the arduino and continue studying the components | None |
+| Jordi Lazo | Sprint 1 progress completed | None |
+| Didac Colominas | Sprint 1 progress completed | None |
 
 
 ## Notes
-* We connected and configure the temperature sensor to the Arduino UNO microcontroller.
-* We connected and configure the LCD screen to the arduino UNO.
-* We installed the arduino IDE on Jordi's PC.
-* We connected and configure the heart rate sensor next to the LCD screen.
-* We install the necessary libraries to be able to use the temperature sensor, the LCD screen and the heart rate sensor.
-* We created the repository on github where we store the controller codes.
+* We downloaded the servo library and studied how it works. 
+* We configure and install the servo in our project alongside the heart rate sensor and LCD screen.
+* We tried to add the MQTT libraries to try send the heart rate sensor data in to our computer but was unsuccessful.
+* We will continue look for documentation and study how to implement the MQTT protocol in our project.
 
-![alt text](https://github.com/JordiLazo/103056_Embedded_and_Ubiquitous_Systems/blob/main/images/daily_scrum_1.png)
+![alt text](https://github.com/JordiLazo/103056_Embedded_and_Ubiquitous_Systems/blob/main/images/daily_scrum_2.png)
