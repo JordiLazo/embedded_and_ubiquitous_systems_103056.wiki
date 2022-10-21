@@ -11,8 +11,8 @@ adaptations.
 | Jordi Lazo | Scrum master |
 | Didac Colominas | Developer |
 
-## Completed tasks
-| Task  | Team member | Completed | Time estimated | Time logged |
+## Product backlog completed
+| Task  | Team member | Completed | Estimated time | Time logged |
 |---|---|---|---|---|
 | 1.0: Read official documentation and manuals of the components  | Jordi Lazo & Didac Colominas | Yes | 2h | 2h |
 | 1.1: Install and set up Arduino IDE search and install all necessary libraries| Jordi Lazo | Yes | 1h | 30 min |
