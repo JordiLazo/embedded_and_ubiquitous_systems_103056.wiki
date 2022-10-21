@@ -22,6 +22,11 @@ adaptations.
 | 1.5: Write the code to be able to move the servo | Didac Colomines | Yes | 1h | 30min |
 | 1.6: Write the code to be able to show the data transferred by the heart rate sensor in the LCD screen | Didac Colomines  | Yes | 1h | 2h |
 
+## Time logged
+| Total time expected | Total time logged |  
+|---|---|
+| 11h | 8h |
+
 ## Feedback
 * We are working great as a team.
 * We have completed all the tasks we purposed on the sprint planning 1 successfully.
