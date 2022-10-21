@@ -12,20 +12,10 @@ adaptations.
 | Didac Colominas | Developer |
 
 ## Completed tasks
-| Task  | Team member |  Completed | Time estimated | Time logged |
+| Task  | Team member | Completed | Time estimated | Time logged |
 |---|---|---|---|---|
-| Read official documentation and manuals of the components  | Jordi Lazo | Yes | 12h | 12h |
-| Install and set up arduino IDE | Jordi Lazo | Yes | 12h | 12h |
-| Configure and connect components |  Didac Colominas | Yes | 12h | 12h |
-| Search for the necessary libraries to be able to test the components |  Didac Colominas | Yes | 12h | 12h |
-| Write the code to be able to read with the heart rate sensor | Jordi Lazo | Yes | 12h | 12h |
-
-## Product backlog
-
-| Task  | Team member | Completed | Time estimated | Time logges |
-|---|---|---|
 | 1.0: Read official documentation and manuals of the components  | Jordi Lazo & Didac Colominas | Yes | 2h | 2h |
-| 1.1: Install and set up arduino IDE search and install all necessary libraries| Jordi Lazo | Yes | 1h | 30 min |
+| 1.1: Install and set up Arduino IDE search and install all necessary libraries| Jordi Lazo | Yes | 1h | 30 min |
 | 1.2: Configure and connect components (LCD, I2C, Arduino UNO, ESP-01,Servo, Heart rate sensor, Temperature Sensor) | Didac Colomines | Yes | 2h | 1h |
 | 1.3: Write the code to be able to read the data transferred by the heart rate sensor | Jordi Lazo | Yes | 2h | 1h |
 | 1.4: Write the code to be able to read the data transferred by the temperature sensor | Jordi Lazo | Yes | 2h | 1h |
