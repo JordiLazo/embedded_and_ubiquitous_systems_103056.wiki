@@ -24,4 +24,4 @@ The purpose of the Daily Scrum is to inspect progress toward the Sprint Goal and
 * We tried to add the MQTT libraries to try send the heart rate sensor data in to our computer but was unsuccessful.
 * We will continue look for documentation and study how to implement the MQTT protocol in our project.
 
-![Daily Scrum 2](https://github.com/JordiLazo/103056_Embedded_and_Ubiquitous_Systems/blob/main/images/daliy_scrum_2.png)
+<img src="https://github.com/JordiLazo/103056_Embedded_and_Ubiquitous_Systems/blob/main/images/daliy_scrum_2.png" width="350" height="450" />
