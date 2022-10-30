@@ -25,3 +25,5 @@ The purpose of the Daily Scrum is to inspect progress toward the Sprint Goal and
 * We have had connection problems between the heart rate sensor and the ESP-01 due to the poor quality of the cables.
 
 ![Daily Scrum 3](https://github.com/JordiLazo/103056_Embedded_and_Ubiquitous_Systems/blob/main/images/daily_scrum_3.jpeg | width=100)
+
+<img src="https://github.com/JordiLazo/103056_Embedded_and_Ubiquitous_Systems/blob/main/images/daily_scrum_3.jpeg" width="200" height="400" />
