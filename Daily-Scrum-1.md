@@ -26,4 +26,4 @@ The purpose of the Daily Scrum is to inspect progress toward the Sprint Goal and
 * We install the necessary libraries to be able to use the temperature sensor, the LCD screen and the heart rate sensor.
 * We created the repository on github where we store the controller codes.
 
-<img src="https://github.com/JordiLazo/103056_Embedded_and_Ubiquitous_Systems/blob/main/images/daily_scrum_1.png" width="450" height="550" />
+<img src="https://github.com/JordiLazo/103056_Embedded_and_Ubiquitous_Systems/blob/main/images/daily_scrum_1.png" width="450" height="650" />
