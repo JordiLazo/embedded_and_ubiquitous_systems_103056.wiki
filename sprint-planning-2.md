@@ -3,13 +3,13 @@ Sprint Planning is an event that defines what can be delivered in the upcoming s
 
 |Start date|End date|
 |---|---|
-|07/10/2022|21/10/2022|
+|21/10/2022|18/11/2022|
 
 ## Sprint team members
 
-| Team member  | Role  |  
+| Team member | Role  |  
 |---|---|
-| Jordi Lazo |  Scrum master |
+| Jordi Lazo | Scrum master |
 | Didac Colominas | Developer |
 
 ## Agenda
