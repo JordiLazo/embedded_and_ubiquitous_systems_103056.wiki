@@ -14,13 +14,16 @@ adaptations.
 ## Product backlog completed
 | Task  | Team member | Completed | Estimated time | Time logged |
 |---|---|---|---|---|
-| 1.0: Read official documentation and manuals of the components  | Jordi Lazo & Didac Colominas | Yes | 2h | 2h |
-| 1.1: Install and set up Arduino IDE search and install all necessary libraries| Jordi Lazo | Yes | 1h | 30 min |
-| 1.2: Configure and connect components (LCD, I2C, Arduino UNO, ESP-01,Servo, Heart rate sensor, Temperature Sensor) | Didac Colomines | Yes | 2h | 1h |
-| 1.3: Write the code to be able to read the data transferred by the heart rate sensor | Jordi Lazo | Yes | 2h | 1h |
-| 1.4: Write the code to be able to read the data transferred by the temperature sensor | Jordi Lazo | Yes | 2h | 1h |
-| 1.5: Write the code to be able to move the servo | Didac Colomines | Yes | 1h | 30min |
-| 1.6: Write the code to be able to show the data transferred by the heart rate sensor in the LCD screen | Didac Colomines  | Yes | 1h | 2h |
+| 2.0: Connect and test the ESP-01 module with the MAX30102 heart rate sensor. | Didac Colomines | Yes | 2h | 2h|
+| 2.1: Write the code for the MAX30102 heart rate sensor to publish a topic and send the data through the test.mosquitto.org server to the MQTT broker. | Didac Colominas | Yes | 4h | 3h |
+| 2.2: Modify the MQTT server to adjust to the parameters received by the ESP-01 + MAX30102 heart rate sensor module and check that they are received and stored in a csv file correctly. | Jordi Lazo | Yes | 1h | 1h |
+| 2.3: Connect and test the ESP-01 module with the Arduino Nano 33 BLE. | Didac Colomines | Yes | No | 2h | 0h |
+| 2.4: Write the code for the ESP-01 + Arduino Nano 33 BLE to publish a topic and send the data through the test.mosquitto.org server to the MQTT broker. | Didac Colomines | No| 2h | 0h |
+| 2.5: Modify the MQTT server to adjust to the parameters received by the ESP-01 + Arduino Nano 33 BLE module and check that they are received and stored in a csv file correctly. | Jordi Lazo | No | 1h | 0h |
+| 2.6: Connect and test the ESP-32 module with the Servo motor and LCD Screen.| Jordi Lazo | Yes | 3h | 3h |
+| 2.7: Write the code for the ESP-32 + Servo motor + LCD Screen to subscribe a topic and receive the data through the test.mosquitto.org server to the LCD Screen and Servo motor.| Jordi Lazo | Yes | 4h | 4h |
+| 2.8: Adjust the code of the ESP-32 module to integrate it with FreeRTOS functions.| Jordi Lazo | No | 6h | 0h |
+| 2.10: Modify the MQTT server to adjust to the parameters received by the ESP-01 + MAX30102 heart rate sensor module and check that they are received and stored in a csv file correctly.| Jordi Lazo | 4h |
 
 ## Time logged
 | Total time expected | Total time logged |  
