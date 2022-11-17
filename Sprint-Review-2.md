@@ -3,7 +3,7 @@ adaptations.
 ## Review date
 | Date |
 |---|
-| 21/10/2022 |
+| 18/11/2022 |
 
 ## Sprint team members
 | Team member | Role |  
