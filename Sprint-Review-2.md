@@ -28,7 +28,7 @@ adaptations.
 ## Time logged
 | Total time expected | Total time logged |  
 |---|---|
-| 25h | 13h |
+| 27h | 13h |
 
 ## Feedback
 * We are working great as a team.
