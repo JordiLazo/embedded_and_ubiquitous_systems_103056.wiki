@@ -23,11 +23,12 @@ adaptations.
 | 2.6: Connect and test the ESP-32 module with the Servo motor and LCD Screen.| Jordi Lazo | 100% | 3h | 3h |
 | 2.7: Write the code for the ESP-32 + Servo motor + LCD Screen to subscribe a topic and receive the data through the test.mosquitto.org server to the LCD Screen and Servo motor.| Jordi Lazo | 100% | 4h | 4h |
 | 2.8: Adjust the code of the ESP-32 module to integrate it with FreeRTOS functions.| Jordi Lazo | 0% | 6h | 0h |
+| 2.9: Write the code to detect if a person is at risk or not..| Jordi Lazo | 0% | 2h | 0h |
 
 ## Time logged
 | Total time expected | Total time logged |  
 |---|---|
-| 23h | 12h |
+| 25h | 12h |
 
 ## Feedback
 * We are working great as a team.
