@@ -32,3 +32,4 @@ Sprint Planning is an event that defines what can be delivered in the upcoming s
 | 2.6: Connect and test the ESP-32 module with the Servo motor and LCD Screen.| Jordi Lazo | 3h |
 | 2.7: Write the code for the ESP-32 + Servo motor + LCD Screen to subscribe a topic and receive the data through the test.mosquitto.org server and send it to the LCD Screen and Servo motor.| Jordi Lazo | 4h |
 | 2.8: Adjust the code of the ESP-32 module to integrate it with FreeRTOS functions.| Jordi Lazo | 6h |
+| 2.9: Write the code to detect if a person is at risk or not..| Jordi Lazo | 2h |
