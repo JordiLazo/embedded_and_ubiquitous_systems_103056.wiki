@@ -23,7 +23,6 @@ adaptations.
 | 2.6: Connect and test the ESP-32 module with the Servo motor and LCD Screen.| Jordi Lazo | Yes | 3h | 3h |
 | 2.7: Write the code for the ESP-32 + Servo motor + LCD Screen to subscribe a topic and receive the data through the test.mosquitto.org server to the LCD Screen and Servo motor.| Jordi Lazo | Yes | 4h | 4h |
 | 2.8: Adjust the code of the ESP-32 module to integrate it with FreeRTOS functions.| Jordi Lazo | No | 6h | 0h |
-| 2.10: Modify the MQTT server to adjust to the parameters received by the ESP-01 + MAX30102 heart rate sensor module and check that they are received and stored in a csv file correctly.| Jordi Lazo | 4h |
 
 ## Time logged
 | Total time expected | Total time logged |  
@@ -35,7 +34,6 @@ adaptations.
 * We have completed all the tasks we purposed on the sprint planning 1 successfully.
 * It took us less time to fulfill all the product backlogs than we expected.
 * We are working coordinately and distribute the work perfectly.
-
 
 ## What to do next
 * We are going to connect and configure the ESP-01. 
