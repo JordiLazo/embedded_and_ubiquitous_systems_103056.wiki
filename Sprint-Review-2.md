@@ -15,7 +15,7 @@ adaptations.
 | Task  | Team member | Completed | Estimated time | Time logged |
 |---|---|---|---|---|
 | 2.0: Connect and test the ESP-01 module with the MAX30102 heart rate sensor. | Didac Colomines | 100% | 2h | 2h|
-| 2.1: Write the code for the MAX30102 heart rate sensor to publish a topic and send the data through the test.mosquitto.org server to the Plataform IoT. | Didac Colominas | 100% | 4h | 3h |
+| 2.1: Write the code for the MAX30102 heart rate sensor to publish a topic and send the data through the test.mosquitto.org server to the Plataform IoT. | Didac Colominas | 100% | 2h | 2h |
 | 2.2: Modify the Plataform IoT to adjust to the parameters received by the ESP-01 + MAX30102 heart rate sensor module and check that they are received and stored in a csv file correctly. | Jordi Lazo | 100% | 1h | 1h |
 | 2.3: Connect and test the ESP-01 module with the Arduino Nano 33 BLE. | Didac Colomines | 100% | No | 2h | 0h |
 | 2.4: Write the code for the ESP-01 + Arduino Nano 33 BLE to publish a topic and send the data through the test.mosquitto.org server to the Plataform IoT. | Didac Colomines | 0%| 2h | 0h |
@@ -27,7 +27,7 @@ adaptations.
 ## Time logged
 | Total time expected | Total time logged |  
 |---|---|
-| 11h | 8h |
+| 23h | 12h |
 
 ## Feedback
 * We are working great as a team.
