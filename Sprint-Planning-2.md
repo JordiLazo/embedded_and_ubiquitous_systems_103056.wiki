@@ -30,3 +30,4 @@ Sprint Planning is an event that defines what can be delivered in the upcoming s
 | 2.5: Modify the MQTT server to adjust to the parameters received by the ESP-01 + Arduino Nano 33 BLE module and check that they are received and stored in a csv file correctly. | Jordi Lazo | 1h |
 | 2.6: Connect and test the ESP-32 module with the Servo motor and LCD Screen.| Jordi Lazo | 3h |
 | 2.7: Write the code for the ESP-32 + Servo motor + LCD Screen to subscribe a topic and receive the data through the test.mosquitto.org server to the LCD Screen and Servo motor.| Jordi Lazo | 4h |
+| 2.8: Adjust the code of the ESP-32 module to integrate it with FreeRTOS functions.| Jordi Lazo | 6h |
