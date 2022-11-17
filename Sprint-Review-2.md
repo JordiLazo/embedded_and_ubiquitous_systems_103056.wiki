@@ -22,8 +22,8 @@ adaptations.
 | 2.5: Modify the Plataform IoT to adjust to the parameters received by the ESP-01 + Arduino Nano 33 BLE module and check that they are received and stored in a csv file correctly. | Jordi Lazo | 0% | 1h | 0h |
 | 2.6: Connect and test the ESP-32 module with the Servo motor and LCD Screen.| Jordi Lazo | 100% | 3h | 3h |
 | 2.7: Write the code for the ESP-32 + Servo motor + LCD Screen to subscribe a topic and receive the data through the test.mosquitto.org server to the LCD Screen and Servo motor.| Jordi Lazo | 100% | 4h | 4h |
-| 2.8: Adjust the code of the ESP-32 module to integrate it with FreeRTOS functions.| Jordi Lazo | 0% | 6h | 0h |
-| 2.9: Determine and implement the method that we will use to detect if a person is at risk or not due to their movement and heart rate. | Jordi Lazo | 0% | 2h | 0h |
+| 2.8: Adjust the code of the ESP-32 module to integrate it with FreeRTOS functions.| Jordi Lazo | 0% | 4h | 0h |
+| 2.9: Determine and implement the method that we will use to detect if a person is at risk or not due to their movement and heart rate. | Didac Colomines | 0% | 6h | 0h |
 
 ## Time logged
 | Total time expected | Total time logged |  
