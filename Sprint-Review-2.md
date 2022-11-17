@@ -31,13 +31,14 @@ adaptations.
 
 ## Feedback
 * We are working great as a team.
-* We have completed all the tasks we purposed on the sprint planning 1 successfully.
-* It took us less time to fulfill all the product backlogs than we expected.
+* We have not completed all the tasks we purposed on the sprint planning 2.
+* It took us a lot of extra time to fulfill all the product backlogs than we expected.
 * We are working coordinately and distribute the work perfectly.
+* We have not been able to finish the project as we would have liked because other subjects had to be prioritized.
+* We are a little happy because we have more than half of the project finished and we will finish it shortly.
 
 ## What to do next
-* We are going to connect and configure the ESP-01. 
-* We are going to create a set up the server to manage all the devices in the same network.
-* We will connect and configure the accelerometer.
-* We will set up the RTOS with our devices.
-* We will try to finish the semester project by the end of the sprint review 2.
+* Finish implementing the ESP-32 module with the FreeRTOS system.
+* Write the code to detect if a person is at risk or not.
+* Finish writing the code for the ESP-01 and the Arduino Nano BLE 33.
+* Test and verify that all components work correctly at the same time.
