@@ -7,20 +7,17 @@
 
 [Sprint Planning 2](sprint%20planning%202)
 
-
-[Sprint Planning 3](sprint%20planning%203)
-
 ##  Sprint Review
 
 [Sprint Review 1](sprint%20review%201)
 
 [Sprint Review 2](sprint%20review%202)
 
-[Sprint Review 3](sprint%20review%203)
-
 ##  Sprint Prospective
 
 [Sprint Retrospective 1](sprint%20retrospective%201)
+
+[Sprint Retrospective 1](sprint%20retrospective%202)
 
 ## Daily Scrum
 
