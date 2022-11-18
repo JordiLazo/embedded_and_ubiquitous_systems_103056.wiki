@@ -17,7 +17,7 @@
 
 [Sprint Retrospective 1](sprint%20retrospective%201)
 
-[Sprint Retrospective 1](sprint%20retrospective%202)
+[Sprint Retrospective 2](sprint%20retrospective%202)
 
 ## Daily Scrum
 
