@@ -33,4 +33,4 @@ Sprint Planning is an event that defines what can be delivered in the upcoming s
 | 2.7: Write the code for the ESP-32 + Servo motor + LCD Screen to subscribe a topic and receive the data through the test.mosquitto.org server and send it to the LCD Screen and Servo motor.| Jordi Lazo | 4h |
 | 2.8: Adjust the code of the ESP-32 module to integrate it with FreeRTOS functions.| Jordi Lazo | 4h |
 | 2.9: Determine and implement the method that we will use to detect if a person is at risk or not due to their movement and heart rate. | Jordi Lazo | 6h |
-| 2.10: Write and draft the final documentation and prepare the final power point presentation of the project | 6h |
+| 2.10: Write and draft the final documentation and prepare the final power point presentation of the project | Jordi Lazo | 6h |
