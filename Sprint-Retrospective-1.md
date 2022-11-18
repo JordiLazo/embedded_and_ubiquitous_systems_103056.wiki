@@ -15,12 +15,5 @@ The purpose of the Sprint Retrospective is to plan ways to increase the process 
 
 | Team Member  | Issue found  |  
 |---|---|
-| Jordi Lazo | Some upgrade? |   
-| Didac Colomines |  Some upgrade? |
-
-## Restrospective Actions
-
-| Action  | Description |  
-|---|---|
-| Action 1 | Revisar els fitxers relacionats amb les notificacions |   
-| Action 2 | Revisar els fitxers relacionats amb la pàgina de detall del llibre |
+| Jordi Lazo | Keep working and studying |   
+| Didac Colomines |  Keep working and studying |
