@@ -24,11 +24,12 @@ adaptations.
 | 2.7: Write the code for the ESP-32 + Servo motor + LCD Screen to subscribe a topic and receive the data through the test.mosquitto.org server to the LCD Screen and Servo motor.| Jordi Lazo | 100% | 4h | 3h |
 | 2.8: Adjust the code of the ESP-32 module to integrate it with FreeRTOS functions.| Jordi Lazo | 0% | 4h | 0h |
 | 2.9: Determine and implement the method that we will use to detect if a person is at risk or not due to their movement and heart rate. | Didac Colomines | 0% | 6h | 0h |
+| 2.10: Write and draft the final documentation and prepare the final power point presentation of the project | 0% | 6h | 0h |
 
 ## Time logged
 | Total time expected | Total time logged |  
 |---|---|
-| 27h | 11h |
+| 33h | 11h |
 
 ## Feedback
 * We are working great as a team.
